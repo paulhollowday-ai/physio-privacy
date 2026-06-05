@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Physio Exercise Tracker</title>
+  <meta name="robots" content="index,follow" />
+  <style>
+    :root {
+      --text: #111114;
+      --muted: #6B6B72;
+      --primary: #0A66C2;
+      --border: #E2E2E6;
+      --bg: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    h2 { font-size: 19px; margin: 32px 0 8px; }
+    p, li { font-size: 16px; }
+    .lead { color: var(--muted); font-size: 16px; margin-bottom: 8px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); }
+    .app { font-weight: 700; }
+    .updated { color: var(--muted); font-size: 13px; margin-top: 40px; border-top: 1px solid var(--border); padding-top: 16px; }
+    .home { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="home">Physio Exercise Tracker</p>
+    <h1>Privacy Policy</h1>
+    <p class="lead">
+      Plain-English summary: this app stores everything on your phone. Nothing
+      you enter — exercise names, schedules, logs, videos — is sent to any
+      server controlled by us. The only exception is anonymous crash reports,
+      described below, and only when you have opted in by installing a version
+      with crash reporting enabled.
+    </p>
+
+    <h2>Who controls your data</h2>
+    <p>
+      The “data controller” under UK GDPR is Paul Hollowday, the developer of
+      this app. You can contact him at
+      <a href="mailto:hollowday.paul@gmail.com">hollowday.paul@gmail.com</a>.
+    </p>
+
+    <h2>What data the app processes</h2>
+    <p>The app stores, on your device only:</p>
+    <ul>
+      <li>Exercise names, optional notes, default sets and reps.</li>
+      <li>Programmes (groupings of exercises) and their colours.</li>
+      <li>Schedules (days and times you want reminders).</li>
+      <li>
+        Log entries when you mark an exercise complete: sets done, reps done,
+        pain score, difficulty score, duration, free-text comments, and the
+        exact timestamp at which you tapped “Log”.
+      </li>
+      <li>Optional video clips you record or pick to demonstrate an exercise.</li>
+      <li>
+        A few app settings (snooze duration, sound on/off, whether you have
+        completed onboarding).
+      </li>
+    </ul>
+
+    <h2>Where it lives</h2>
+    <p>
+      All of the above sits in your phone’s app sandbox (a private SQLite
+      database file plus a folder of video files). It is not synced to the
+      cloud automatically. If you uninstall the app, that data is deleted by
+      the operating system.
+    </p>
+
+    <h2>When data leaves the device</h2>
+    <p>
+      Only when you actively choose to share it, using your phone’s standard
+      share sheet:
+    </p>
+    <ul>
+      <li>
+        <span class="app">Backup zip:</span> when you tap “Create backup”, the
+        app builds a .zip of the database and videos and hands it to your share
+        sheet. You decide where it goes (iCloud Drive, Google Drive, email,
+        etc.). Once shared, it is governed by the policy of whichever service
+        you chose.
+      </li>
+      <li>
+        <span class="app">PDF / CSV report:</span> when you tap “Share with
+        physio”, the app generates a file on your device and hands it to the
+        share sheet. Same rule — once you send it, it leaves our control.
+      </li>
+    </ul>
+
+    <h2>Crash reports (Sentry)</h2>
+    <p>
+      To find and fix bugs, the app may send anonymous crash reports to Sentry
+      (sentry.io). These contain technical details about the crash: the error
+      message, stack trace, the operating system version, and a random
+      installation identifier. They do <span class="app">not</span> contain any
+      of your exercises, logs, names, or videos. Sentry is processed under their
+      own privacy policy at
+      <a href="https://sentry.io/privacy/">sentry.io/privacy</a>.
+    </p>
+    <p>
+      If crash reporting is not configured for a given build, no crash data is
+      sent at all.
+    </p>
+
+    <h2>Permissions the app asks for</h2>
+    <ul>
+      <li>
+        <span class="app">Notifications:</span> to remind you at the time you
+        scheduled an exercise. Reminders are scheduled and fired by the
+        operating system locally; nothing is sent to a server.
+      </li>
+      <li>
+        <span class="app">Camera and microphone:</span> only when you choose to
+        record a video demonstration of an exercise.
+      </li>
+      <li>
+        <span class="app">Photo library / files:</span> only when you choose to
+        pick an existing video from your library, or to import a backup file.
+      </li>
+    </ul>
+
+    <h2>Your rights under UK GDPR</h2>
+    <ul>
+      <li>
+        <span class="app">Access:</span> the app shows you everything it stores.
+        You can also export the raw data via “Backup” or as a CSV from the
+        Report tab.
+      </li>
+      <li>
+        <span class="app">Erasure:</span> you can delete an individual log from
+        its detail screen, archive an exercise or programme from its edit
+        screen, or uninstall the app to wipe everything.
+      </li>
+      <li>
+        <span class="app">Portability:</span> the backup zip is a standard
+        SQLite file plus video files; the CSV is plain text. Both are open,
+        documented formats you can read with other tools.
+      </li>
+      <li>
+        <span class="app">Complaint:</span> if you are unhappy with how your
+        data is handled, you can complain to the UK Information Commissioner’s
+        Office (<a href="https://ico.org.uk">ico.org.uk</a>).
+      </li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>
+      The app is not directed at children under 13. If you are a parent or
+      guardian managing this app on a child’s device on behalf of their
+      physiotherapy programme, the data above sits on that device, not with us.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy materially changes, the in-app version will be updated and
+      the “Last updated” date below will change. Continuing to use the app after
+      that constitutes acceptance.
+    </p>
+
+    <p class="updated">Last updated: 10 May 2026</p>
+  </main>
+</body>
+</html>
